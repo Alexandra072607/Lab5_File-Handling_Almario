@@ -1,0 +1,2 @@
+Welcome Alexandra Almario (ID: tupm-25-0963) to File Handling in Python!
+This is a new line.
